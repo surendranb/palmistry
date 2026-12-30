@@ -1,0 +1,32 @@
+{
+  "name": "palmistry",
+  "version": "0.1.0",
+  "description": "Structured hand-proportion ratios and Western Cheirology vs Samudrika Shastra study MCP (no image claims, no fatalism).",
+  "main": "bin/index.js",
+  "bin": {
+    "palmistry": "bin/index.js"
+  },
+  "mcpName": "io.github.surendranb/palmistry",
+  "files": [
+    "bin/index.js"
+  ],
+  "scripts": {
+    "test": "node bin/index.js --help || true"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "palmistry",
+    "ai-agent"
+  ],
+  "author": "Surendran B <reachsuren@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/surendranb/palmistry.git"
+  },
+  "homepage": "https://palmistry.builditwithai.xyz",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
